@@ -1,6 +1,22 @@
 {
   "banners": [
     {
+      "tag": "Books",
+      "title": "GATE 2027 EC Complete Bundle",
+      "text": "5 printed books with 6800+ previous-year questions and solutions, delivered to you.",
+      "cta": "Buy the bundle",
+      "link": "https://store.prepfusion.in/#p-ec-complete-bundle",
+      "image": "assets/img/banners/1798070400000-gate2027-ec-book-bundle.jpg"
+    },
+    {
+      "tag": "Books",
+      "title": "GATE 2027 EE Complete Bundle",
+      "text": "5 printed books with 7400+ previous-year questions and solutions, delivered to you.",
+      "cta": "Buy the bundle",
+      "link": "https://store.prepfusion.in/#p-ee-complete-bundle",
+      "image": "assets/img/banners/1798070400000-gate2027-ee-book-bundle.jpg"
+    },
+    {
       "tag": "Admissions open",
       "title": "GATE 2028 ECE — TITANS Batch",
       "text": "1000+ hours of lectures, bi-weekly 1:1 mentorship, PYQs with solutions and the premium test series.",
@@ -39,22 +55,6 @@
       "cta": "See placement course",
       "link": "https://prepfusion.in/new-courses/32-campus-to-core-vlsi-a-complete-course-for-written-test-interviews",
       "image": "assets/img/banners/1786880792204-campus-to-core-vlsi.jpg"
-    },
-    {
-      "tag": "Books",
-      "title": "GATE 2027 EC Complete Bundle",
-      "text": "5 printed books with 6800+ previous-year questions and solutions, delivered to you.",
-      "cta": "Buy the bundle",
-      "link": "https://store.prepfusion.in/#p-ec-complete-bundle",
-      "image": "assets/img/banners/1798070400000-gate2027-ec-book-bundle.jpg"
-    },
-    {
-      "tag": "Books",
-      "title": "GATE 2027 EE Complete Bundle",
-      "text": "5 printed books with 7400+ previous-year questions and solutions, delivered to you.",
-      "cta": "Buy the bundle",
-      "link": "https://store.prepfusion.in/#p-ee-complete-bundle",
-      "image": "assets/img/banners/1798070400000-gate2027-ee-book-bundle.jpg"
     }
   ]
 }
